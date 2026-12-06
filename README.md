@@ -1,5 +1,7 @@
 # Tavily AI Tutor
 
+[![CI](https://github.com/GalDaich/tavily-ai-tutor/actions/workflows/ci.yml/badge.svg)](https://github.com/GalDaich/tavily-ai-tutor/actions/workflows/ci.yml)
+
 Ask one question about artificial intelligence or machine learning and receive a concise lesson backed by current Tavily sources.
 
 ## Setup
